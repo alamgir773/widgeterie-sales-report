@@ -138,4 +138,4 @@ The 396,978 order lines came from 60 monthly Excel tabs with typos and gaps. 6,5
 
 The data work and the formulas are in the [technical documentation](TECHNICAL_DOCUMENTATION.md), and the full analysis is in the [notebook](La_Widgeterie_Part_B_Reason_and_Decision.ipynb).
 
-**Contact:** [Your name] | [LinkedIn] | [Portfolio website]
+**Contact:** Alamgir Hossan Patwary · [LinkedIn](https://www.linkedin.com/in/mohammad-alamgir-hossan-patwary)
