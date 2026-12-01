@@ -40,7 +40,7 @@ For each decision I asked one question:
 
 ### 1. Don't renew the sales bonus plan: units sold did not grow
 
-![Units sold and revenue by year](chart_1_revenue_units.png)
+![Units sold and revenue by year](images/chart_1_revenue_units.png)
 
 The plan should not be renewed, and its budget should not rise to €400K. Since it started in 2022, La Widgeterie has sold slightly fewer units a year, not more: 2,074,701 on average from 2022 to 2024, against 2,088,694 in 2020 and 2021 (−0.7%). Over those three years, the plan cost €750,000.
 
@@ -50,7 +50,7 @@ If sales needs an incentive, it should be measured in units sold, because revenu
 
 ### 2. Start building stock in July: 119,834 units ready by 1 November
 
-![Average monthly demand against plant capacity](chart_2_peak_stock.png)
+![Average monthly demand against plant capacity](images/chart_2_peak_stock.png)
 
 The plant can start building stock as late as July, and must have 119,834 units in the warehouse on 1 November. November and December are the only months above the plant's capacity of 190,000 units a month. On average, they need 61,480 and 58,354 units more than the plant can make.
 
@@ -67,7 +67,7 @@ If any single past year repeated, the stock needed would range from 108,612 to 1
 
 ### 3. Keep SKU-9325: dropping it saves €150K a year but loses €262K of margin
 
-![Margin lost compared with savings](chart_3_retiring_sku.png)
+![Margin lost compared with savings](images/chart_3_retiring_sku.png)
 
 Keep SKU-9325. Dropping it would cost €112,039 more in margin each year than it saves.
 
@@ -82,7 +82,7 @@ The margin lost is larger than the savings in every year from 2020 to 2024. Drop
 
 ### 4. Sign the backup agreement with Payet: Carpentier is 37.6% of its region
 
-![Expected margin saved by the agreement at each failure probability](chart_4_backup_agreement.png)
+![Expected margin saved by the agreement at each failure probability](images/chart_4_backup_agreement.png)
 
 The backup agreement with Payet, another wholesaler in Carpentier's city, is worth its €15,000 a year.
 
