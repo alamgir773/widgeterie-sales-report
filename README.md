@@ -44,7 +44,9 @@ For each decision I asked one question:
 
 The plan should not be renewed, and its budget should not rise to €400K. Since it started in 2022, La Widgeterie has sold slightly fewer units a year, not more: 2,074,701 on average from 2022 to 2024, against 2,088,694 in 2020 and 2021 (−0.7%). Over those three years, the plan cost €750,000.
 
-The 12% growth the head of sales points to is real in revenue, but units sold fell 0.7% from 2020 to 2024. The difference is price. The average price per unit rose 12.8%, from €11.36 to €12.82, because every one of the 20 parts went up 3% each year.
+The chart shows the gap. Revenue (orange line) rises every year, while units sold (bars) stay almost flat, and the average with the plan (blue dashed line) is below the average before it (grey dashed line). The units axis starts at 2.03M, so the bars exaggerate small differences: the change in units is less than 1% in either direction.
+
+The 12% growth the head of sales points to is real in revenue, but units sold were 0.7% lower in 2024 than in 2020. The difference is price. The average price per unit rose 12.8%, from €11.36 to €12.82, mainly because every one of the 20 parts went up 3% each year.
 
 If sales needs an incentive, it should be measured in units sold, because revenue rises with prices on its own. This data can't tell what volume would have been without the plan, for example if the market shrank.
 
