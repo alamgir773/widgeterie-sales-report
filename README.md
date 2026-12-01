@@ -8,7 +8,7 @@ Python (pandas, matplotlib, python-docx) · 396,978 order lines from 60 Excel ta
 | --- | --- |
 | `README.md` | This page: the business case and the recommendations |
 | [TECHNICAL_DOCUMENTATION.md](TECHNICAL_DOCUMENTATION.md) | The data, the business inputs, the issue and assumption logs, and how each number is calculated |
-| `images/chart_1_revenue_units.png` … `images/chart_2_peak_stock.png` | The charts on this page |
+| [images/](images/) | The charts on this page: [chart 1](images/chart_1_revenue_units.png), [chart 2](images/chart_2_peak_stock.png), [chart 3](images/chart_3_retiring_sku.png), [chart 4](images/chart_4_backup_agreement.png) |
 
 > **Executive summary**
 >
