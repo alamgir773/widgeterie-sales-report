@@ -136,6 +136,6 @@ The 396,978 order lines came from 60 monthly Excel tabs with typos and gaps. 6,5
 - **Regions:** I checked that no order line was lost when the regions were added.
 - **Automation:** the notebook rebuilds every number, chart and the Word decision report from the raw files, so the analysis can be rerun when new data arrives.
 
-The data work and the formulas are in the [technical documentation](TECHNICAL_DOCUMENTATION.md), and the full analysis is in the [notebook](La_Widgeterie_Part_B_Reason_and_Decision.ipynb).
+The data work and the formulas are in the [technical documentation](TECHNICAL_DOCUMENTATION.md). 
 
 **Contact:** Alamgir Hossan Patwary · [LinkedIn](https://www.linkedin.com/in/mohammad-alamgir-hossan-patwary)
