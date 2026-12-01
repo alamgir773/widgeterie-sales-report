@@ -21,9 +21,7 @@ This document explains how the four decisions in the [README](README.md) and in 
 
 | File | What it is |
 | --- | --- |
-| `La_Widgeterie_Part_B_Reason_and_Decision.ipynb` | Full pipeline: data preparation, the four decisions, charts and the Word report |
-| `La_Widgeterie_Decision_Report.pdf` | The decision report for Sophie Mercier (6 pages) |
-| `decision1_bonus_plan.png` … `decision4_carpentier.png` | One chart per decision, used in the report |
+| [images/](images/) | One chart per decision, used in the report [chart 1](images/chart_1_revenue_units.png), [chart 2](images/chart_2_peak_stock.png), [chart 3](images/chart_3_retiring_sku.png), [chart 4](images/chart_4_backup_agreement.png) |
 | `README.md` | Project summary and the four decisions |
 | `TECHNICAL_DOCUMENTATION.md` | This document |
 
