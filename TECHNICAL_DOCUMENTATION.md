@@ -8,8 +8,6 @@ This document explains how the four decisions in the [README](README.md) and in 
 - the calculation behind every number,
 - the outputs, including the Word decision report.
 
-The full code is in the notebook in this repository: [`La_Widgeterie_Part_B_Reason_and_Decision.ipynb`](La_Widgeterie_Part_B_Reason_and_Decision.ipynb).
-
 ## Decisions at a glance
 
 | Question | Decision | Main reason |
