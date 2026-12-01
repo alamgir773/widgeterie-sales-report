@@ -8,7 +8,7 @@ Python (pandas, matplotlib, python-docx) · 396,978 order lines from 60 Excel ta
 | --- | --- |
 | `README.md` | This page: the business case and the recommendations |
 | [TECHNICAL_DOCUMENTATION.md](TECHNICAL_DOCUMENTATION.md) | The data, the business inputs, the issue and assumption logs, and how each number is calculated |
-| `decision1_bonus_plan.png` … `decision4_carpentier.png` | The charts on this page |
+| `images/chart_1_revenue_units.png` … `images/chart_2_peak_stock.png` | The charts on this page |
 
 > **Executive summary**
 >
